@@ -1,0 +1,626 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Marko One", serif;
+}
+
+.menu {
+    display: flex;
+    position: fixed;
+    max-width: 1000px;
+    left: 50%;
+    z-index: 900;
+
+    transform: translate(-50%);
+    width: 95%;
+
+    margin: 2rem auto 0;
+    border: 1px solid black;
+
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 40px;
+    padding: 1rem;
+
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+
+    transform: translateX(-50%); 
+    animation: menu 1.5s ease-out;
+}
+
+.menu-lateral {
+    position: fixed;
+    background-color: rgb(52, 52, 52, 0.95);
+    z-index: 9997;
+    width: 50%;
+    height: 100%;
+    top: 0;
+    left: 100%;
+    opacity: 0;
+
+    transition: all .6s ease-in-out;
+}
+
+.menu-lateral ul {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1rem;
+    position: absolute;
+    font-size: 1.6rem;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.menu-lateral a {
+    color: white;
+}
+
+.menu-lateral strong {
+    font-size: 2.2rem;
+    color: red;
+}
+
+.addMenu {
+    display: none;
+    z-index: 9999;
+    padding: 0.5rem;
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    background: none;
+}
+
+.addMenu strong {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+video {
+    width: 100vw;
+    height: 100vh;
+    z-index: -2;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+}
+
+.fundoBlack {
+    background-color: rgba(255, 255, 255, 0.8);
+    width: 100vw;
+    z-index: -1;
+    height: 100vh;
+    top: 0;
+    position: fixed;
+}
+
+@keyframes menu {
+    from {
+        transform: translateX(60%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(-50%);
+        opacity: 1;
+    }
+}
+
+header div img {
+    color: black;
+    margin: 0 0 0 30px;
+    width: 2.5rem;
+}
+
+header ul {
+    display: flex;
+}
+
+header li {
+    margin-right: 24px;
+}
+
+header li a {
+    color: black;
+    padding: 0.1rem 0.4rem;
+    border-radius: 9999px;
+
+    transition: background-color .3s ease-in-out,
+    color .15s ease-in;
+}
+
+header li a:hover {
+    background-color: rgba(86, 86, 86, 0.05);
+    color: rgb(80, 80, 80);
+}
+
+main {
+    padding: 9rem 0 0 0;
+}
+
+.txt-main {
+    max-width: 1000px;
+    width: 95%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.txt-main h1 {
+    -webkit-backdrop-filter: blur(2px);
+    background-color: rgba(128, 128, 128, 0.05);
+    font-family: "Rubik Mono One", monospace;
+    font-size: 1.8rem;
+    color: rgb(74, 74, 74);
+    backdrop-filter: blur(2px);
+    border-radius: 4rem;
+    padding: 0.8rem 0.2rem;
+}
+
+.txt-main h3 {
+    margin-top: 1rem;
+}
+
+.txt-main strong {
+    font-size: 1.2rem;
+    color: rgb(58, 58, 58);
+    text-shadow: 0px 0px 5px rgb(58, 58, 58, 0.5);
+}
+
+.btn-main {
+    margin-top: 1rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.btn-main a {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    border: 1px solid green;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    color: green;
+    background-color: rgba(255, 255, 255, 0.2);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+
+    transition: border .3s ease-in-out, color .2s ease-in-out, background-color .3s ease-in-out;
+}
+
+.btn-main ion-icon {
+    font-size: 1.3rem;
+}
+
+.btn-main a:hover {
+    border: 1px solid white;
+    color: rgb(255, 255, 255);
+    background-color: rgba(38, 144, 0, 0.4);
+}
+
+#inicio img {
+    margin-top: 2rem;
+    width: 100%;
+    opacity: 0.95;
+    border-radius: 9999px;
+}
+
+.container-about {
+    max-width: 1000px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img-about {
+    width: 30%;
+}
+
+.img-about img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.txt-about {
+    width: 60%;
+}
+
+.txt-about h1 {
+    font-family: "Rubik Mono One", monospace;
+    color: rgb(58, 58, 58);
+    -webkit-backdrop-filter: blur(2px);
+    background-color: rgba(128, 128, 128, 0.2);
+    backdrop-filter: blur(2px);
+    border-radius: 4rem;
+    padding: 0.5rem 0.2rem;
+    text-align: center;
+}
+
+.txt-about p {
+    margin-top: 1rem;
+    font-family: "Marko One", serif;
+}
+
+.container-port {
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 0 2rem;
+    width: 95%;
+    flex-direction: column;
+    text-align: center;
+}
+
+.txt-retrato button {
+    font-family: "Rubik Mono One", monospace;
+    color: rgb(58, 58, 58);
+    -webkit-backdrop-filter: blur(2px);
+    background-color: rgba(128, 128, 128, 0.2);
+    backdrop-filter: blur(2px);
+    font-size: 1.2rem;
+    border-radius: 4rem;
+    margin: 0 35px 1rem;
+    padding: 0.5rem 1.5rem;
+}
+
+.txt-retrato button:hover {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+.txt-retrato button:focus {
+    color: rgba(255, 255, 255, 0.515);
+    border: 1px solid white;
+    background-color: rgb(58, 58, 58, 0.8);
+}
+
+.img-retratos {
+    display: flex;
+    margin-top: 2rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.rtt {
+    width: 15rem;
+    height: 15rem;
+    overflow: hidden;
+    border-radius: 10px;
+    display: inline-block;
+
+    position: relative;
+}
+
+.rtt img{
+    width: 15rem;
+    display: block;
+}
+
+.rtt:hover {
+    box-shadow: 0px 0px 10px black;
+}
+
+.add {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
+.rtt {
+  position: relative;
+  display: inline-block;
+}
+
+/* Fundo */
+.rtt .fundo {
+  background-color: rgba(125, 125, 125, 0.5);
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 2;
+
+  opacity: 0;
+  transition: 0.3s ease-in;
+}
+
+/* Texto */
+.rtt .mais {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3.5rem;
+  z-index: 3;
+  opacity: 0;
+  transform: rotate(-90deg);
+
+  transition: 0.3s ease-in;
+}
+
+/* Quando passar o mouse sobre .rtt (ou o link), mostrar os dois */
+.rtt:hover .fundo {
+  opacity: 1;
+}
+
+.rtt:hover .mais {
+    opacity: 1;
+    transform: rotate(0deg);
+    transform: translate(-50%, -50%);
+}
+
+.retratos.ativo {
+    display: block;
+}
+
+.retratos {
+    display: none;
+}
+
+.casamentos.ativo {
+    display: block;
+}
+
+.casamentos {
+    display: none;
+}
+
+.urbano-retro.ativo {
+    display: block;
+}
+
+.urbano-retro {
+    display: none;
+}
+
+.container-servicos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 0 auto;
+
+    max-width: 1000px;
+    padding: 0 0 2rem;
+    width: 95%;
+}
+
+.templates {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+
+    padding: 2rem 0;
+}
+
+.img-servicos {
+    width: 35%;
+}
+
+.img-servicos img {
+    width: 100%;
+    border-radius: 25px;
+}
+
+.txt-servicos h1 {
+    font-family: "Rubik Mono One", monospace;
+    color: rgb(58, 58, 58);
+    -webkit-backdrop-filter: blur(2px);
+    background-color: rgba(128, 128, 128, 0.2);
+    backdrop-filter: blur(2px);
+    border-radius: 4rem;
+    padding: 0.5rem 0.2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.txt-button {
+    display: flex;
+    flex-direction: column;
+
+    width: 55%;
+    align-items: center;
+}
+
+.agendar {
+    margin-top: 1rem;
+    width: 65%;
+    text-align: center;
+    padding: 0.6rem 0.2rem;
+
+    font-family: "Rubik Mono One", monospace;
+    color: rgb(58, 58, 58);
+
+    border: 2.5px solid black;
+    border-radius: 25px;
+
+    -webkit-backdrop-filter: blur(2px);
+    background-color: rgba(128, 128, 128, 0.089);
+    backdrop-filter: blur(2px);
+
+    transition: box-shadow .3s ease-in-out, color .3s ease-in-out;
+}
+
+.agendar:hover {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+
+    color: rgba(58, 58, 58, 0.8);
+}
+
+.container-box {
+    display: grid;
+    text-align: center;
+
+    margin-top: 1.5rem;
+    gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.box {
+    background-color: rgba(128, 128, 128, 0.35);
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+    gap: 8px;
+    justify-content: space-between;
+}
+
+.box h3 {
+    padding: 0 1.4rem;
+    font-family: "Winky Rough", sans-serif;
+    font-size: 1.4rem;
+}
+
+.box img {
+    border-radius: 20px;
+}
+
+.box a {
+    border: 2.5px solid #585858;
+    font-family: "Rubik Mono One", monospace;
+    background-color: #58585839;
+    color: #585858;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+
+    transition: all .3s ease-in-out;
+}
+
+.box a:hover {
+    background-color: #585858;
+    border: 2.5px solid rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.ft-urbana {
+    width: 100%;
+    border-radius: 9999px;
+}
+
+#contato {
+    background-color: gray;
+    border-top: 10px solid rgb(193, 193, 193);
+    border-radius: 20px 20px 0 0;
+}
+
+.container-contato {
+    max-width: 1000px;
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 0;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.container-contato ul {
+    color: white;
+    width: 33%;
+    text-align: center;
+}
+.container-contato ul li h3 {
+    margin-bottom: 0.5rem;
+    color: white;
+}
+
+.container-contato li, .container-contato a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.container-contato ion-icon {
+    font-size: 1.5rem;
+    opacity: 1;
+    margin: 1rem 0.4rem;
+}
+
+@media (max-width: 800px) {
+    .container-contato {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .templates {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .container-box {
+        grid-template-columns: min-content;
+    }
+
+    .box {
+        width: 18rem;
+    }
+
+    .menu ul {
+        display: none;
+    }
+
+    .addMenu {
+        display: block;
+    }
+
+    .menu-lateral.ativo {
+        left: 50%;
+        opacity: 1;
+    }
+
+    .container-about {
+        flex-direction: column;
+    }
+
+    .img-about {
+        width: 60%;
+    }
+
+    .txt-about {
+        width: 95%;
+    }
+
+    .img-servicos {
+        width: 50%;
+    }
+
+    .txt-button {
+        width: 95%;
+    }
+}
+
+@media (max-width: 400px) {
+    .menu img {
+        display: none;
+    }
+    .menu {
+        width: 50%;
+    }
+
+    #inicio img, .ft-urbana {
+        display: none;
+    }
+}
